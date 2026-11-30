@@ -102,8 +102,20 @@ cost = [  # coupon/effective (Reported) or market yield (News)
 
 # ---------- What's new (rolling 7 days) ----------
 news = [
+ dict(date="2026-11-28", co="CRWV / NBIS", tag="News", h="IBD: CoreWeave and Nebius set to be dropped from the Nasdaq-100 at the December reconstitution (announcement 11 Dec after the close, effective 21 Dec) on 27 Nov closing ranks",
+      d="CoreWeave ranked outside the top 125 non-financial Nasdaq names and needed a >10% rally to keep its seat (IBD via The Inference). Index exit means passive selling and a thinner equity bid just as both rely on equity-linked funding alongside contract-backed debt. On the 27 Nov half day the group bounced: CoreWeave +3.7% to $44.15, Nebius +5.3% to $89.46, IREN +5.9% to $13.61 (still ~31%/51%/53% down over a month). Equity signal only; credit inputs unchanged.", src=["infNdx","gicNeo"]),
+ dict(date="2026-11-28", co="SpaceX", tag="News", h="Musk says Google wants to rent more computing capacity from SpaceX (X post; no details)",
+      d="Existing Google cloud agreement: $920m a month from Oct 2026 to Jun 2029 for ~110,000 Nvidia GPUs and related kit; Anthropic and Google agreements total >$70bn (SpaceX filing, June, via CNBC/Reuters). Unconfirmed by SpaceX or Google; no new contract, so inputs unchanged.", src=["cnbcSpcxGoog"]),
+ dict(date="2026-11-29", co="Financing market", tag="News", h="Firmus (Australia; not in the set): FY26 loss $38m on $51m revenue, $1.2bn Blackstone-led debt at ~9% and $8.3bn of chip purchase commitments; founders have pledged all their shares to lenders",
+      d="Brisbane Times / SMH, based on ASIC filings: no listing by 30 Nov triggers 5% bonus shares for investors (a further 15% if none within six months) and investors gain put rights after five years. Firmus is still marketing a ~$1.5bn bond (~8%) within a debt package of up to $4bn. A read on how private neocloud funding is being stretched.", src=["btFirmus","dcdFirmus"]),
+ dict(date="2026-11-26", co="Nvidia / supply", tag="News", h="CNBC: Nvidia chip sellers tell neoclouds they will not supply GPUs if any of the capacity will be rented to Chinese companies (stricter than Nvidia's earlier 50% threshold)",
+      d="Follows the BIS remote-access rule effective 19 Nov. Sellers are looking for new buyers for GPUs originally meant for data centres serving Chinese clients; TNW reports thousands of B300s for sale and B300 rental prices down ~7% in a month. Read-across: Nscale's ByteDance-linked revenue and any Asia-facing capacity; softer B300 rental prices are a GPU-value headwind for collateral. No company in the set has disclosed an impact.", src=["cnbcChinaRent","tnwB300","bisRemote"]),
+ dict(date="2026-11-26", co="Financing market", tag="News", h="Semafor: JPMorgan and Citi are marketing portfolios of AI-related loans, some via synthetic risk transfers, to shed risk or make room to lend more",
+      d="No sizes, prices or buyers reported; partly normal year-end balance-sheet work. Adds to HSBC/ING/SocGen sales of Oracle-linked project loans and UOB's planned SRT: bank appetite for AI-infrastructure risk is being recycled to private investors rather than withdrawn. Credit inputs unchanged.", src=["semAiDebt","bzSemafor"]),
+ dict(date="2026-11-24", co="Neoclouds", tag="Opinion", h="Opinion: SALP Letter 5, 24 Nov 2026 - Situational Awareness LP says neoclouds (CoreWeave, Nebius, IREN) trade at ~1.0-1.2x already-signed contracts and sees rising borrowing costs as navigable via self-funding cash flows; it backed Sharon AI under Nvidia's floor-guaranteed AICP structure",
+      d="Third-party opinion from an investor in the space (letter dated 24 Nov; SALP also says it is long spot compute incl. SpaceX and Nebius and led Fluidstack rounds), not a fact or a dashboard input. Its valuation multiple is not verified here; neocloud CDS and bond prices (CoreWeave 2031s ~18%) imply a far less benign credit view. Scores and inputs unchanged.", src=["salpL5","ge24Salp"]),
  dict(date="2026-11-27", co="CRWV", tag="News", h="CoreWeave's $4.5bn Meta-backed GPU DDTL still in preparation for a launch as soon as the week of 30 Nov; Polymarket odds of a CoreWeave bankruptcy filing by end-2027 rise to 21% (12% in October)",
-      d="No launch, pricing or 8-K yet (EDGAR checked 28 Nov); talk still 7-7.5% with IG ratings expected, vs ~18% on the unsecured 2031s. Prediction-market odds are a sentiment gauge, not a credit input. Still not counted in liquidity; pro-forma watch item unchanged.", src=["bzCrwvPoly","bbgCrwvLoan"]),
+      d="No launch, pricing or 8-K yet (EDGAR checked 30 Nov SGT, covering the 27 Nov half day and weekend); talk still 7-7.5% with IG ratings expected, vs ~18% on the unsecured 2031s. Prediction-market odds are a sentiment gauge, not a credit input. Still not counted in liquidity; pro-forma watch item unchanged.", src=["bzCrwvPoly","bbgCrwvLoan"]),
  dict(date="2026-11-27", co="GLXY", tag="News", h="Galaxy registers Helios 5, a ~$1.3bn Phase III data-centre building at Helios (349,595 sq ft; construction Nov 2026 to Jun 2028) with Texas TDLR",
       d="Filed by Galaxy Helios II LLC; Phase III serves CoreWeave's 526 MW commitment across three phases (15-year leases). Financing for Phase III is not disclosed; the Helios II 9.875% notes and DB term loan are the existing project debt. Credit inputs unchanged.", src=["dcdGlxyH5","tdlrH5","glxyQ"]),
  dict(date="2026-11-25", co="APLD", tag="Mgmt", h="Applied Digital 8-K (Item 7.01) furnishes a new investor deck: 275 MW online, 1.285 GW under construction, 1.56 GW contracted ($41.13bn base term / $98.36bn with renewals, ~75% IG); ~$2.30bn stabilised NOI",
@@ -148,12 +160,10 @@ news = [
       d="Contracted base-term lease revenue now >$41bn (~$100bn with renewals), >1.6 GW contracted, ~75% investment-grade (Mgmt); delivery from 1H 2028. Bridge: SOFR+300bp, draws conditional on construction milestones, rate approvals, lender consents and covenants, so not counted in liquidity (as with WhiteFiber's NC-1 loan). Remaining Delta Forge 1 and Polaris Forge 3 project finance targeted for Q1 2027, Delta Forge 2 in Q2 2027 (Mgmt). No 8-K on EDGAR yet; quarter-end inputs unchanged.", src=["apldLease","apldBridge"]),
  dict(date="2026-11-23", co="Financing market", tag="News", h="Nvidia-backed Firmus (Australia) seeks a ~$1.5bn bond in a debt package of up to $4bn, cut from ~$7.5bn targeted two months ago",
       d="Bloomberg-sourced: 69-month bond and bank loan, bond yield ~8%, loan ~523bp over the benchmark; BBB from at least two agencies; proceeds for Nvidia GB300s in Indonesia (with DayOne). 912 MW pipeline, 46 MW built. Not in the coverage set; a read on pricing for GPU-backed neocloud debt.", src=["dcdFirmus","zbFirmus"]),
- dict(date="2026-11-22", co="Nscale", tag="News", h="Observer: Nscale's IPO hopes dim as its ByteDance-linked sales draw scrutiny under tightening US chip rules",
-      d="Singapore-based ByteDance unit Spring at one point accounted for 73% of sales; the updated S-1 lists 'potential exposure' to a supplier with reported links to a blacklisted company. Nscale declined to comment (IPO quiet period). Adds to the IPO and 2027 funding risk already flagged.", src=["obsNscl","nsclS1"]),
- dict(date="2026-11-22", co="Supply chain", tag="News", h="FT: Dell, HPE, Lenovo and Supermicro seek 20-45% more on signed AI-server contracts before delivery as memory costs soar",
-      d="Memory prices up >400% since early 2024 (JPMorgan, cited by FT); GPU-server prices up at least 20-30% per one source. XTX Markets is suing Dell in Ireland over a demanded extra $62-70m on a $549m fixed-price order. Upside risk to capex per MW for GPU neoclouds; no company in the set has quantified an impact.", src=["ftServer"]),
 ]
 earlier = [
+ dict(date="2026-11-22", h="Observer: Nscale's IPO hopes dim as ByteDance-linked sales (Spring once 73% of sales) draw scrutiny under tighter US chip rules", src=["obsNscl","nsclS1"]),
+ dict(date="2026-11-22", h="FT: Dell, HPE, Lenovo and Supermicro seek 20-45% more on signed AI-server contracts as memory costs soar; XTX sues Dell", src=["ftServer"]),
  dict(date="2026-11-20", h="Sector sell-off: IREN -16%, Applied Digital and Core Scientific -12%, TeraWulf -10% intraday; IREN's >$4bn ARR target slipped to Jan-Feb 2027", src=["saIren","wsAiInfra","tikrIren"]),
  dict(date="2026-11-20", h="Trump threatens a 'tremendous tax' on US companies building AI data centres abroad (no rate or mechanism)", src=["cnbcTrumpDc"]),
  dict(date="2026-11-20", h="Apollo and Goldman price ~$44bn of notes for SpaceX's Saturn GPU lease vehicle (8-K sizes the master lease at ~$40bn)", src=["rtSaturn","spcx8kLease"]),
@@ -178,12 +188,13 @@ earlier = [
  dict(date="2026-11-04", h="Oracle issues $10bn notes (7.000%-8.650%) and 86.2m shares; TeraWulf secures Google credit backstop", src=["orcl8k","wulfGoog"]),
 ]
 upcoming = [
- dict(when="By ~1 Dec 2026", what="IREN 8-K with final 24 Nov AGM vote results (all six proposals passed on preliminary results, incl. share settlement of the prepaid forwards and capped calls); not on EDGAR at the 28 Nov check", kind="Governance", src=["irenProxy","trIrenAgm"]),
- dict(when="As soon as week of 30 Nov 2026", what="CoreWeave $4.5bn Meta-backed GPU DDTL launch (Morgan Stanley/MUFG; IG ratings expected, 7-7.5% talk)", kind="Financing", src=["bbgCrwvLoan"]),
+ dict(when="By ~1 Dec 2026", what="IREN 8-K with final 24 Nov AGM vote results (all six proposals passed on preliminary results, incl. share settlement of the prepaid forwards and capped calls); not on EDGAR at the 30 Nov SGT check", kind="Governance", src=["irenProxy","trIrenAgm"]),
+ dict(when="As soon as week of 30 Nov 2026", what="CoreWeave $4.5bn Meta-backed GPU DDTL launch (Morgan Stanley/MUFG; IG ratings expected, 7-7.5% talk); no launch or pricing reported as of 30 Nov SGT", kind="Financing", src=["bbgCrwvLoan"]),
  dict(when="Rest of 2026", what="CoreWeave principal due: $2.4bn", kind="Maturity", src=["crwvQ"]),
  dict(when="Rest of 2026", what="Galaxy 2026 exchangeable notes (~$0.45bn) mature", kind="Maturity", src=["glxyQ"]),
  dict(when="By ~9 Dec 2026", what="WhiteFiber NC-1 $200m initial term-loan funding window (30 days from 9 Nov close; two 30-day extensions allowed)", kind="Deal closing", src=["wyfi8k"]),
  dict(when="8-9 Dec 2026", what="FOMC decision (Waller floated +50bp)", kind="Macro", src=["fomc","cnbcWaller"]),
+ dict(when="11 Dec 2026 (after US close); effective 21 Dec", what="Nasdaq-100 annual reconstitution: IBD (28 Nov) projects CoreWeave and Nebius to be removed on 27 Nov closing ranks (equity-funding read-across)", kind="Market", src=["infNdx"]),
  dict(when="10 & 17 Dec 2026", what="Hut 8 Beacon Point: ERCOT audit results (10 Dec) and unconditional base-load classification (17 Dec); gates Phase 2 project financing", kind="Financing", src=["bsHut"]),
  dict(when="~14 Dec 2026 (est., unconfirmed)", what="Oracle Q2 FY27 results", kind="Earnings", src=["orclDate"]),
  dict(when="By 4 Dec 2026 (40-day deadline; 9 Dec if NT 10-Q)", what="Nvidia Q3 FY27 10-Q: detail on the $32bn neocloud commitments and the new $9.5bn power-and-systems guarantee", kind="Filing", src=["cnbcNvda","sotNvdaQ"]),
@@ -389,7 +400,7 @@ edgar = dict(checked=now.strftime("%d %b %Y %H:%M SGT"),
   src=["orcl8k","nbis6kCiti","wulf8kRev","spcx8kLease","wyfiQ","wyfi8k","wyfi8kb","crwv144","nvda8kCeo","apld8kPepa","crwv4Rsu","glxy4Buy","apld8kDeck"])
 
 out = dict(
-  updated_iso=now.isoformat(timespec="seconds"), updated_sgt=now.strftime("%d %b %Y, %H:%M"), asof="28 Nov 2026",
+  updated_iso=now.isoformat(timespec="seconds"), updated_sgt=now.strftime("%d %b %Y, %H:%M"), asof="30 Nov 2026",
   sources=S, companies=companies, agg=agg, cost=cost, news=news, earlier=earlier, upcoming=upcoming,
   scale=scale, sim=dict(factors=sim, score=simScore), telecom=telecom, verdict=verdict, macro=macro,
   discrepancies=discrepancies, claims=claims, gaps=gaps, edgar=edgar,
