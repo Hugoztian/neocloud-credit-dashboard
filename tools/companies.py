@@ -247,7 +247,7 @@ PUB = [
    ("Total debt by type","$5.5bn at 30 Sep (vs $137m at 30 Jun) · Reported prelim.: ~$4.9bn GPU DDTLs, $790m Kvandal DC facility; $3.36bn convertible loan notes incl. $1bn from Nvidia · Reported",["nsclS1","axiosNscl"]),
    ("Financing cost","Filed DDTLs price at SOFR+2.375% (Ward County $1.85bn; North Carolina $1.2bn); Iceland facility 5.5% margin · Reported (S-1 exhibits). Blended cost n/a",["nsclS1"]),
    ("Capacity","n/a - not disclosed in summary data. 40 MW at WhiteFiber NC-1 now operational · Reported (WhiteFiber 10-Q)",["wyfiQ"]),
-   ("Time to revenue","Revenue starts as capacity is delivered; needs additional financing to meet 2027 obligations · Reported (via Axios)",["nsclS1","axiosNscl"]),
+   ("Time to revenue","Revenue starts as capacity is delivered; needs additional financing to meet 2027 obligations · Reported (via Axios). IPO pushed to 2027 (March likeliest); at least $30bn needed for the Anthropic Monarch campus, which Anthropic can terminate if financing or delivery fails · News (Bloomberg, 3 Dec 2026)",["nsclS1","axiosNscl","bbgNsclIpo"]),
    ("Potential revenue","$105.8bn TCV · Reported. Needs $19-21bn of data-centre capex excl. GPUs · Reported",["nsclS1"]),
    ("EBITDA & interest","9M revenue $307.5m, adj. EBITDA -$289.5m · Reported prelim. Interest n/a",["nsclS1"]),
    ("Leverage","n/m - negative EBITDA. Net debt $1.9bn · Calc",["nsclS1"]),
