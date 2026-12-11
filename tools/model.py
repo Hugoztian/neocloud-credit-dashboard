@@ -39,7 +39,7 @@ M = {
   gpuLbl="Haircut applied to cloud infrastructure revenue ($7,388m of $19,345m in Q1 FY27) · Reported",
   A5Lbl="Baa2 (negative) / BBB- / BBB → BBB band → 4",
   leaseNote="S&P counts $260bn of future data-centre leases and $13bn of power obligations and sees adjusted leverage in the mid-4x area in FY27; it may downgrade again (to high yield) if leverage stays above 4.5x · News (PPC Land citing S&P, 18 Jul 2026). Moody's Baa2 outlook negative (2 Nov 2026) · News",
-  mkt=dict(spread=318, worst=8.87, worstLbl="6.85% Feb 2066", cds="356bp record (25 Nov)", src=["aiTracker","cnbcCds","saCds"]),
+  mkt=dict(spread=318, worst=8.87, worstLbl="6.85% Feb 2066", cds=">400bp record (10 Dec; 356bp on 25 Nov)", src=["aiTracker","cnbcCds","saCds","yfOrclCds"]),
   prepay=dict(pct=40, txt="$11.4bn customer prepayments in Q1 FY27 vs $28.5bn capex ≈ 40% · Calc (Reported inputs)", src=["orclQ"]),
   conc="OpenAI ~$300bn of $664bn RPO ≈ 45% · News/Calc",
   backstops=[], stack=[["Notes and other borrowings",125.3]], fy="May"),
