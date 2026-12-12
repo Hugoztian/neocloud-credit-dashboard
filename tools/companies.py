@@ -312,7 +312,7 @@ PRIV = [
    ("Backlog","~$50bn in Sep 2026 (from $15bn in Jun), mostly Anthropic · News (WSJ via TechCrunch, 6 Oct 2026)",["tcLambda"]),
    ("Counterparty risk","Anthropic's filing: Lambda missed a facility-lease deadline, so the ~$34.9bn August agreement (of ~$41.3bn total) is terminable by either party; neither had given notice as of the 18 Nov prospectus · News (11 Nov, 21 Nov 2026)",["infLambda","jaLambda"]),
    ("Debt","$1bn senior secured fixed-rate financing closed 1 Oct 2026 (funds >30k Nvidia GB300/VR200 GPUs) · News (company PR). Lambda Compute I rated A (low) by Morningstar DBRS · News/agency. Total debt n/a",["bwLambda","dbrsLambda"]),
-   ("Equity","Raising up to $4bn at $14.5bn pre-money (Blackstone, Coatue) · News (6 Oct 2026)",["tcLambda"]),
+   ("Equity","Raising up to $4bn at $14.5bn pre-money (Blackstone, Coatue) · News (6 Oct 2026). The Information (8 Dec 2026): Blackstone and Coatue have both passed; Nvidia expected to invest again; round size and valuation unclear · News",["tcLambda","drLambdaPass"]),
    ("Nvidia / upstream","Nvidia leases back ~18,000 GPUs for ~$1.5bn over 4 years · News (8 Sep 2025). The Information reports Nvidia has guaranteed nearly $20bn of Lambda leases · News, unverified (does not fit Nvidia's own $118bn guarantee breakdown; may sit within the $32bn neocloud commitments)",["dcdLambdaNv","infoLambda","ttNvda"]),
   ]),
  dict(id="crusoe", name="Crusoe", ticker="Private", listing="Private", size="Small", region="North America", type="Developer / neocloud",
